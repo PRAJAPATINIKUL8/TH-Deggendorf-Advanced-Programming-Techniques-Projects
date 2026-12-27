@@ -4,6 +4,8 @@
 
 When several wafer lots wait for one machine, does changing their order help the line meet deadlines?
 
+**[View the main Python file (run.py)](02_Simulation/run.py)** · The script runs both scenarios and exports the results. Running it requires the private `dispatch.py` module.
+
 ![Animated comparison of the stress scenario](replay.gif)
 
 ## What changed

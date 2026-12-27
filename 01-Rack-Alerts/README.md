@@ -4,6 +4,8 @@
 
 How many notifications does a technician receive when a temperature sensor briefly spikes or drops out?
 
+**[View the main Python file (run.py)](02_Simulation/run.py)** · The script runs both scenarios and exports the results. Running it requires the private `alerts.py` module.
+
 ![Animated comparison of the stress scenario](replay.gif)
 
 ## What changed
