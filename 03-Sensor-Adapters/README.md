@@ -1,14 +1,14 @@
-# 03 · Industrial sensor gateway
+# Industrial sensor gateway
 
-**Adapter pattern** · Synthetic coolant loop
+Nikul Prajapati , M.Sc. Electrical Engineering and Information Technology (Automation), TH Deggendorf.
 
-A cooling operator needs temperature and pressure readings in consistent units. How many usable readings reach the operator when instruments report in different units and some messages arrive late?
+## Project description
 
-![Cumulative results for 80 synthetic packets](replay.gif)
+The simulated coolant loop receives temperature and pressure readings in different units. An adapter converts each instrument’s readings to common units. The gateway also checks for late or invalid messages.
 
-## Measured results
+## Data and results
 
-The gateway delivered **60 correct readings** in the stress run. The baseline accepted 16 more packets, but all 16 were invalid. It also reported the wrong value for 20 valid readings.
+Both runs contain 60 valid readings. The stress run adds 10 stale packets and 10 other faults. The baseline accepted 16 invalid packets and misread 20 valid ones. The gateway reported all 60 valid readings correctly and rejected all 20 faulty packets.
 
 | Run | Approach | Accepted | Correct | Conversion errors | Invalid accepted |
 |---|---|---:|---:|---:|---:|
@@ -17,16 +17,14 @@ The gateway delivered **60 correct readings** in the stress run. The baseline ac
 | Stress · 80 packets | Baseline | 76 | 40 | 20 | 16 |
 | Stress · 80 packets | Gateway | 60 | 60 | 0 | 0 |
 
-Accepted counts include all three categories to their right. Both runs contain the same 60 valid readings. The stress run adds 10 stale packets and 10 other faults.
+![Cumulative results for 80 synthetic packets](replay.gif)
 
-[View the final dashboard](dashboard.png)
+The three columns after “Accepted” add up to the accepted count. The simulation assumes synchronized clocks. A delayed but otherwise valid reading can leave a gap in the output. The test measures data quality, not processing speed.
 
-## Trade-off and limits
+## Main project file
 
-Stricter screening can leave gaps when good measurements arrive late. Both runs assume synchronized clocks. A different delay distribution or unit mix would change the counts. This study measures data quality in a scripted simulation. It provides no evidence about live equipment or processing speed.
+The Python source is private. The [dashboard](dashboard.png) shows the final packet counts for both methods.
 
-Independent portfolio study developed with AI assistance.
+## Use of AI
 
----
-
-Nikul Prajapati , M.Sc. Electrical Engineering and Information Technology (Automation), TH Deggendorf.
+AI assisted with the simulation project and documentation.
