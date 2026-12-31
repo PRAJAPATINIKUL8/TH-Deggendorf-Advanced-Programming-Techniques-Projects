@@ -13,6 +13,7 @@ These Python simulations compare two ways to process the same input. For example
 | 01 | [Rack temperature alerts](01-Rack-Alerts/) | Observer | 11 alerts fell to 2, with a 2 s delay per incident. | [run.py](01-Rack-Alerts/02_Simulation/run.py) |
 | 02 | [Wafer dispatch on one tool](02-Wafer-Dispatch/) | Strategy | Total lateness fell from 68 to 22 min for nine lots. | [run.py](02-Wafer-Dispatch/02_Simulation/run.py) |
 | 03 | [Industrial sensor gateway](03-Sensor-Adapters/) | Adapter | The gateway accepted all 60 valid readings and rejected 20 faulty packets. | [Replay](03-Sensor-Adapters/replay.gif) |
+| 04 | [Alarm lifecycle simulator](04-Alarm-Lifecycle/) | State | 5 incident starts · baseline missed 2 recurrences |
 
 ## Basic usage
 
